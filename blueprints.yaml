@@ -1,0 +1,46 @@
+name: External Gallery
+slug: external-gallery
+type: plugin
+version: 1.0.0
+description: External Gallery presets selector
+
+form:
+  fields:
+    tabs:
+      type: tabs
+      active: 1
+      fields:
+        content:
+          type: tab
+          title: Page (External Gallery)
+          fields:
+
+            header.gallery_preset:
+              type: select
+              label: Galerie auswählen (Preset)
+              description: Wähle eine gespeicherte Galerie aus user/config/external-gallery-presets.yaml
+              default: ''
+              options:
+                '': '-- bitte wählen --'
+                wedel_2025_03_15: '2025-03-15 Wedel'
+                leer_2025: '2025 Leer'
+                neu_2025_07_10: '2025-07-10 Neue Galerie'
+
+            header.nc_host:
+              type: text
+              label: (Fallback) Nextcloud Host
+              description: Nur verwenden wenn kein Preset gewählt ist (z.B. carraway.spdns.de)
+              default: ''
+
+            header.nc_token:
+              type: text
+              label: (Fallback) Nextcloud Token
+              description: Nur verwenden wenn kein Preset gewählt ist (z.B. s/xxxxx)
+              default: ''
+
+            header.gallery_date:
+              type: date
+              label: (Optional) Datum
+              description: Wird nur genutzt wenn nicht aus Share-Name ableitbar.
+              format: Y-m-d
+              default: ''

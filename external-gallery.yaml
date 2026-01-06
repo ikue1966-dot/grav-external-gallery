@@ -1,0 +1,8 @@
+---
+title: Galerie
+template: external-gallery
+enabled: true
+thumb_min_per_request: 0
+
+---
+
